@@ -1,1 +1,2 @@
-python run_maxcut.py data/problema.csv
+pip install qiskit qiskit-optimization
+python qaoa_component.py
